@@ -7,7 +7,7 @@
     desc "macOS application"
     homepage "https://github.com/hugounavez/cafecito"
     
-    depends_on macos: ">= :tahoe"
+    depends_on macos: :tahoe
 
     app "Cafecito.app"
   end
